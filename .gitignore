@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+*.moved-aside
+*.xcuserdatad/
+*.xcuserstate
+
+# Built App Bundle
+NotchSprout.app/
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Large / Duplicate / Local Media Assets
+Resources/ASMR/*.mp3
+Resources/Music/*.mp3
+remember to rest - Daniel Saint Music.mp3
+NotchSprout_Launch_Video.mp4
+NotchSprout_Launch_With_Audio.mp4
+LaunchVideo/captures/
+LaunchVideo/previews/
+
+# Personal Data Files (kept locally, excluded from Git)
+Resources/pure_2000_urge_questions.json

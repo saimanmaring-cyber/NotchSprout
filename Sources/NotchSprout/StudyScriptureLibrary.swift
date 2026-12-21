@@ -1,0 +1,121 @@
+import Foundation
+
+struct FaithEntry {
+    let ref: String
+    let text: String
+    let isAffirmation: Bool
+}
+
+enum StudyScriptureLibrary {
+    static let bibleVerses: [FaithEntry] = [
+        // Purity, Self-Control & Victory Over Temptation (25)
+        FaithEntry(ref: "1 CORINTHIANS 10:13", text: "God is faithful; He will not let you be tempted beyond what you can bear.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 119:9", text: "How can a young person stay on the path of purity? By living according to Your word.", isAffirmation: false),
+        FaithEntry(ref: "JOB 31:1", text: "I made a covenant with my eyes not to look with lust.", isAffirmation: false),
+        FaithEntry(ref: "2 TIMOTHY 2:22", text: "Flee the evil desires of youth and pursue righteousness, faith, love, and peace.", isAffirmation: false),
+        FaithEntry(ref: "MATTHEW 5:8", text: "Blessed are the pure in heart, for they shall see God.", isAffirmation: false),
+        FaithEntry(ref: "GALATIANS 5:16", text: "Walk by the Spirit, and you will not gratify the desires of the flesh.", isAffirmation: false),
+        FaithEntry(ref: "ROMANS 12:2", text: "Be transformed by the renewing of your mind to know God's good and perfect will.", isAffirmation: false),
+        FaithEntry(ref: "JAMES 4:7", text: "Submit yourselves to God. Resist the devil, and he will flee from you.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 51:10", text: "Create in me a pure heart, O God, and renew a steadfast spirit within me.", isAffirmation: false),
+        FaithEntry(ref: "2 CORINTHIANS 10:5", text: "We take captive every thought to make it obedient to Christ.", isAffirmation: false),
+        FaithEntry(ref: "PHILIPPIANS 4:8", text: "Whatever is true, noble, right, pure, and lovely—think about such things.", isAffirmation: false),
+        FaithEntry(ref: "PROVERBS 4:23", text: "Above all else, guard your heart, for everything you do flows from it.", isAffirmation: false),
+        FaithEntry(ref: "1 CORINTHIANS 6:19-20", text: "Your body is a temple of the Holy Spirit; therefore honor God with your body.", isAffirmation: false),
+        FaithEntry(ref: "ROMANS 6:14", text: "Sin shall no longer be your master, because you are under grace.", isAffirmation: false),
+        FaithEntry(ref: "1 JOHN 1:7", text: "The blood of Jesus, His Son, purifies us from all sin.", isAffirmation: false),
+        FaithEntry(ref: "REVELATION 12:11", text: "They triumphed over him by the blood of the Lamb and the word of their testimony.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 101:3", text: "I will not look with approval on anything that is vile.", isAffirmation: false),
+        FaithEntry(ref: "1 THESSALONIANS 4:3-4", text: "It is God's will that you should be sanctified and control your own body in honor.", isAffirmation: false),
+        FaithEntry(ref: "TITUS 2:12", text: "Grace teaches us to say No to ungodliness and to live self-controlled, upright lives.", isAffirmation: false),
+        FaithEntry(ref: "1 PETER 5:8-9", text: "Be alert and of sober mind. Resist the enemy, standing firm in the faith.", isAffirmation: false),
+        FaithEntry(ref: "JOHN 8:36", text: "So if the Son sets you free, you will be free indeed.", isAffirmation: false),
+        FaithEntry(ref: "ROMANS 8:1", text: "There is now no condemnation for those who are in Christ Jesus.", isAffirmation: false),
+        FaithEntry(ref: "PROVERBS 25:28", text: "Like a city whose walls are broken is a person who lacks self-control.", isAffirmation: false),
+        FaithEntry(ref: "MATTHEW 26:41", text: "Watch and pray so that you will not fall into temptation.", isAffirmation: false),
+        FaithEntry(ref: "1 JOHN 4:4", text: "The One who is in you is greater than the one who is in the world.", isAffirmation: false),
+
+        // Wisdom, Focus, Strength, Peace & Study Diligence (25)
+        FaithEntry(ref: "PHILIPPIANS 4:13", text: "I can do all things through Christ who strengthens me.", isAffirmation: false),
+        FaithEntry(ref: "PROVERBS 3:5-6", text: "Trust in the Lord with all your heart, and He will make your paths straight.", isAffirmation: false),
+        FaithEntry(ref: "ISAIAH 41:10", text: "Fear not, for I am with you; I will strengthen you and uphold you.", isAffirmation: false),
+        FaithEntry(ref: "JOSHUA 1:9", text: "Be strong and courageous. The Lord your God is with you wherever you go.", isAffirmation: false),
+        FaithEntry(ref: "JEREMIAH 29:11", text: "For I know the plans I have for you, plans to give you hope and a future.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 46:1", text: "God is our refuge and strength, an ever-present help in trouble.", isAffirmation: false),
+        FaithEntry(ref: "COLOSSIANS 3:23", text: "Whatever you do, work at it with all your heart, as working for the Lord.", isAffirmation: false),
+        FaithEntry(ref: "JAMES 1:5", text: "If any of you lacks wisdom, ask God, who gives generously to all.", isAffirmation: false),
+        FaithEntry(ref: "MATTHEW 11:28", text: "Come to me, all you who are weary and burdened, and I will give you rest.", isAffirmation: false),
+        FaithEntry(ref: "ROMANS 8:28", text: "In all things God works for the good of those who love Him.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 23:1", text: "The Lord is my shepherd; I lack nothing.", isAffirmation: false),
+        FaithEntry(ref: "2 TIMOTHY 1:7", text: "God gave us not a spirit of fear, but of power, love, and a sound mind.", isAffirmation: false),
+        FaithEntry(ref: "PROVERBS 16:3", text: "Commit to the Lord whatever you do, and He will establish your plans.", isAffirmation: false),
+        FaithEntry(ref: "ISAIAH 40:31", text: "Those who hope in the Lord will renew their strength and soar on wings.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 119:105", text: "Your word is a lamp for my feet and a light on my path.", isAffirmation: false),
+        FaithEntry(ref: "GALATIANS 6:9", text: "Let us not become weary in doing good, for at the proper time we will reap.", isAffirmation: false),
+        FaithEntry(ref: "PHILIPPIANS 4:6-7", text: "Do not be anxious about anything; the peace of God will guard your heart and mind.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 37:5", text: "Commit your way to the Lord; trust in Him and He will act.", isAffirmation: false),
+        FaithEntry(ref: "MATTHEW 6:33", text: "Seek first His kingdom and His righteousness, and all these things will be given.", isAffirmation: false),
+        FaithEntry(ref: "PROVERBS 2:6", text: "For the Lord gives wisdom; from His mouth come knowledge and understanding.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 121:1-2", text: "My help comes from the Lord, the Maker of heaven and earth.", isAffirmation: false),
+        FaithEntry(ref: "1 CORINTHIANS 16:13", text: "Be on your guard; stand firm in the faith; be courageous; be strong.", isAffirmation: false),
+        FaithEntry(ref: "PSALM 32:8", text: "I will instruct you and teach you in the way you should go.", isAffirmation: false),
+        FaithEntry(ref: "LAMENTATIONS 3:22-23", text: "His compassions never fail; they are new every morning.", isAffirmation: false),
+        FaithEntry(ref: "HEBREWS 12:1", text: "Let us run with perseverance the race marked out for us.", isAffirmation: false)
+    ]
+
+    static let faithAffirmations: [FaithEntry] = [
+        // Authority in Jesus' Name & Blood of Jesus Over Lust, Pornography & Temptation (25)
+        FaithEntry(ref: "IN JESUS' NAME", text: "I plead the blood of Jesus over my mind; lust and pornography have zero power over me.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I command every spirit of lust and impurity to flee from my mind right now in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am washed clean by the blood of Jesus, and I walk in complete purity today.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I guard my eyes and my screen under the authority of Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I break every chain of pornography and secret temptation by the blood of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I take every impure thought captive and submit it to the Lordship of Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am not a slave to fleshly urges; by the blood of Jesus I am completely free.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I reject every snare of lust in Jesus' mighty name and choose holiness and honor.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I stand under the covering of the blood of Jesus; no darkness can enter my thoughts.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I overcome every temptation by the blood of the Lamb and the power of Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I declare my body is a holy temple of the Spirit, cleansed by the blood of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I refuse to feed my eyes with pornography; in Jesus' name my desires are purified.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I walk in the authority of Jesus Christ over every habit that tried to hold me back.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I silence every lying voice of temptation right now by the precious blood of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am a new creation in Christ; old habits of lust are dead and gone in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I choose self-control, dignity, and purity through the strength of Jesus within me.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I plead the blood of Jesus over my heart, my eyes, and every click I make today.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I resist the enemy in the name of Jesus, and every impure urge flees from me.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I walk in light and truth; shame and addiction are broken by the blood of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I have the mind of Christ; pure, noble, and clean thoughts fill me in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I declare total victory over lust and distraction through the finished work of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I turn away from every trap of pornography in Jesus' name and turn toward my calling.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am strengthened by the Holy Spirit and sealed by the blood of Jesus today.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I reign over my impulses through the power and authority of Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I honor God with my eyes, my mind, and my time in the mighty name of Jesus.", isAffirmation: true),
+
+        // Study Focus, Wisdom, Sharp Memory, Discipline & Calling in Jesus' Name (25)
+        FaithEntry(ref: "IN JESUS' NAME", text: "I have a sound, sharp, and disciplined mind by the power of Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I receive divine wisdom, clarity, and deep retention as I study in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I break every spirit of laziness, fatigue, and distraction right now in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I study with excellence and joy, knowing Jesus strengthens my mind every minute.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I command anxiety, doubt, and fear of failure to leave me in the name of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I plead the blood of Jesus over my focus; nothing will steal my study hours today.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I grasp complex concepts clearly and recall what I learn by the grace of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I walk in supernatural consistency and endurance through the strength of Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I declare that God's peace guards my mind and sharpens my concentration in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I cast down procrastination under the authority of Jesus and finish my targets today.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am anointed for wisdom and understanding, just like Daniel, in the name of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I stay calm, focused, and steady under exam pressure through the power of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I commit this study session to Jesus Christ, and He establishes every effort I make.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I reject mental fog and weariness; the Spirit of Jesus renews my strength right now.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am disciplined, faithful, and unstoppable in my preparation through Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I speak peace over my thoughts and laser focus over my reading in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I redeem my time with purpose and diligence under the guidance of Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I declare that every hour I sow in faith will bear a mighty harvest in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I walk in courage and confidence because Jesus goes before me in every exam.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I refuse to quit or lose heart; by the strength of Jesus I will finish strong.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I plead the blood of Jesus over my future, my calling, and my service to others.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I absorb truth and knowledge swiftly with the wisdom God gives me in Jesus' name.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I rise above every distraction and lock into deep work through Jesus Christ.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I am crowned with favor, clarity, and perseverance in the mighty name of Jesus.", isAffirmation: true),
+        FaithEntry(ref: "IN JESUS' NAME", text: "I glorify God through my discipline, my purity, and my hard work in Jesus' name.", isAffirmation: true)
+    ]
+}
