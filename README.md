@@ -4,6 +4,11 @@
 
 # NotchSprout
 
+[![Build](https://github.com/saimanmaring-cyber/NotchSprout/actions/workflows/build.yml/badge.svg)](https://github.com/saimanmaring-cyber/NotchSprout/actions/workflows/build.yml)
+![Platform](https://img.shields.io/badge/platform-macOS%2014%2B-black)
+![Swift](https://img.shields.io/badge/Swift-6.0-orange)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 A native macOS notch focus timer, accountability coach, study workspace, and ambient companion built with **Swift 6** and **SwiftUI / AppKit**.
 
 Everything lives right inside the MacBook notch — staying completely out of your way until you hover or need it.
@@ -58,13 +63,26 @@ Everything lives right inside the MacBook notch — staying completely out of yo
 
 ```text
 NotchSprout/
-├── Package.swift                 # Swift 6.0 manifest (macOS 14+)
-├── build_app.sh                  # Release build, .app bundler & ad-hoc signer
-├── docs/screenshots/             # README screenshots
+├── .github/workflows/build.yml     # macOS CI build workflow
+├── Package.swift                   # Swift 6.0 manifest (macOS 14+)
+├── build_app.sh                    # Release build, .app bundler & ad-hoc signer
+├── CONTRIBUTING.md                 # Architecture & PR guidelines
+├── SECURITY.md                     # Privacy stance & vulnerability reporting
+├── LICENSE                         # MIT License
+├── docs/screenshots/               # README screenshots (4 views)
 ├── Resources/
-│   ├── AppIcon.icns              # Application icon
-│   └── pure_1000_playbook.json   # Offline coping playbook
-└── Sources/NotchSprout/          # 45 SwiftUI / AppKit source files
+│   ├── AppIcon.icns                # Application icon
+│   └── pure_1000_playbook.json     # Offline coping playbook
+└── Sources/NotchSprout/            # 45 Swift files organized by domain
+    ├── App/                        # Entry point, NSPanel & TimerViewModel (3)
+    ├── Features/
+    │   ├── Focus/                  # Timer stages, coach, blocker, breaks (13)
+    │   ├── Study/                  # Tasks, forest, tags & analytics (6)
+    │   ├── Portal/                 # Notes, clipboard & edge companion (4)
+    │   └── PureRecovery/           # Local recovery tracker & streak card (5)
+    ├── Audio/                      # Ambient audio, hymns & haptics (3)
+    ├── Visuals/                    # Mascot, scenes, oceans & animations (7)
+    └── Faith/                      # Optional scripture & dioramas (4)
 ```
 
 ---
@@ -82,6 +100,12 @@ open NotchSprout.app
 > **Note:** On first use of browser focus checks, macOS will prompt for **Automation** permission (`NSAppleEventsUsageDescription`) for Safari, Chrome, or Arc.
 
 ---
+
+## Contributing, Security & License
+
+- See [CONTRIBUTING.md](CONTRIBUTING.md) for module guidelines and PR checks.
+- See [SECURITY.md](SECURITY.md) for private vulnerability reporting.
+- Released under the [MIT License](LICENSE).
 
 ## Privacy, Security & Known Notes
 
