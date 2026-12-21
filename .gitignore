@@ -24,14 +24,16 @@ NotchSprout.app/
 *.key
 secrets.*
 
+# Excluded Integrations & Video Sources
+GoogleAppsScript_Sync.gs
+LaunchVideo/
+NotchSprout_Launch_Video.mp4
+NotchSprout_Launch_With_Audio.mp4
+
 # Large / Duplicate / Local Media Assets
 Resources/ASMR/*.mp3
 Resources/Music/*.mp3
 remember to rest - Daniel Saint Music.mp3
-NotchSprout_Launch_Video.mp4
-NotchSprout_Launch_With_Audio.mp4
-LaunchVideo/captures/
-LaunchVideo/previews/
 
 # Personal Data Files (kept locally, excluded from Git)
 Resources/pure_2000_urge_questions.json
