@@ -16,9 +16,9 @@ Everything lives right inside the MacBook notch — staying completely out of yo
 | :---: | :---: |
 | ![Focus Timer](docs/screenshots/focus-timer.png) | ![Clean Break Guard](docs/screenshots/break-guard.png) |
 
-| Accountability Coach & Shield |
-| :---: |
-| ![Accountability Coach](docs/screenshots/accountability-coach.png) |
+| Accountability Coach & Shield | Pure Recovery Tracker |
+| :---: | :---: |
+| ![Accountability Coach](docs/screenshots/accountability-coach.png) | ![Pure Recovery Tracker](docs/screenshots/pure-tracker.png) |
 
 ---
 
